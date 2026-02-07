@@ -1,0 +1,9 @@
+services:
+  project-http:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SOURCE_CODE: "cmd/http"
+    ports:
+      - "8080:8080"
